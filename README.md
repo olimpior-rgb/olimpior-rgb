@@ -1,16 +1,77 @@
-## Hi there 👋
+# Olá 👋, eu sou Rodrigo da Silva Olimpio
 
-<!--
-**olimpior-rgb/olimpior-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://readme-typing-svg.herokuapp.com/?color=58A6FF&size=24&center=false&vCenter=true&width=500&lines=Estudante+de+Programação;Focado+em+Java+e+Python;Sempre+evoluindo+🚀" />
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Onde me encontrar
+
+<p align="left">
+  <a href="https://github.com/olimpior-rgb">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.instagram.com/rodrigo__olimpio/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Linguagens
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python" />
+</p>
+
+---
+
+### 🧠 Conhecimentos
+
+- 🔹 Lógica de programação  
+- 🔹 Estruturas condicionais e de repetição  
+- 🔹 Arrays, listas e dicionários  
+- 🔹 Métodos e funções    
+
+---
+
+### 🛠️ Ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,idea,git,github" />
+</p>
+
+---
+
+
+## 🔥 Streak
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=olimpior-rgb&theme=tokyonight&hide_border=false" />
+</p>
+
+---
+
+## 🚀 Em evolução
+
+- 📚 Aprofundando em Java e Python  
+- 🧠 Melhorando lógica e estrutura de código  
+- 🚀 Desenvolvendo projetos práticos  
+
+---
+
+## 🚀 Filosofia
+
+> _"Evoluir um pouco todos os dias é melhor do que tentar ser perfeito de uma vez."_  
+
+---
+
+## 🧩 Extras
+
+![Profile Views](https://komarev.com/ghpvc/?username=olimpio-rgb&color=blue)
+
+---
+
+⭐ If you like my work, consider starring a repository  
+🤝 Always open to collaborations and new ideas
